@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>BLEEZE ♣️ | Web3 Growth & Distribution Operator</title>
+  <meta name="description" content="Helping early-stage Web3 founders turn attention into structured distribution and consistent user growth.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brandDark: '#0B0C0E',       /* Premium Midnight Charcoal from PFP shadow base */
+            brandCard: '#16181D',       /* Premium Slate extracted from the suit jacket profile */
+            brandBorder: '#23272F',     /* High-end separator outline */
+          },
+          fontFamily: {
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* Premium Minimalist Scrollbar */
+    ::-webkit-scrollbar { width: 4px; }
+    ::-webkit-scrollbar-track { background: #0B0C0E; }
+    ::-webkit-scrollbar-thumb { background: #23272F; border-radius: 2px; }
+    ::-webkit-scrollbar-thumb:hover { background: #ffffff; }
+
+    /* Clean Reveal System */
+    .reveal {
+      opacity: 0;
+      transform: translateY(15px);
+      transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .premium-blur-nav {
+      background: rgba(11, 12, 14, 0.75);
+      backdrop-filter: blur(24px);
+      -webkit-backdrop-filter: blur(24px);
+    }
+  </style>
+</head>
+
+<body class="bg-brandDark text-white font-sans antialiased overflow-x-hidden">
+
+  <nav class="fixed top-0 w-full z-[100] premium-blur-nav border-b border-brandBorder">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 h-20 flex items-center justify-between">
+
+      <div class="flex items-center gap-3.5">
+        <div class="relative group">
+          <div class="absolute -inset-1 bg-white rounded-full blur opacity-5 group-hover:opacity-15 transition duration-500"></div>
+          <img src="bleeze.png" class="relative w-11 h-11 rounded-full border border-brandBorder object-cover object-top" alt="Bleeze Profile">
+        </div>
+        <div class="flex flex-col text-left">
+          <span class="font-sans font-extrabold text-white text-base tracking-tight leading-none uppercase" style="line-height: 1.1 !important;">Bleeze ♣️ Eth </span>
+          <span class="text-[9px] font-bold uppercase tracking-[0.2em] text-gray-400 mt-1" style="line-height: 1.0 !important;">Growth &amp; Distribution</span>
+        </div>
+      </div>
+
+      <div class="hidden md:flex items-center gap-8">
+        <a href="#problem" class="text-[10px] font-bold uppercase tracking-[0.2em] text-gray-400 hover:text-white transition-all duration-200">The Problem</a>
+        <a href="#solution" class="text-[10px] font-bold uppercase tracking-[0.2em] text-gray-400 hover:text-white transition-all duration-200">The System</a>
+        <a href="#services" class="text-[10px] font-bold uppercase tracking-[0.2em] text-gray-400 hover:text-white transition-all duration-200">Services</a>
+        <a href="#proof" class="text-[10px] font-bold uppercase tracking-[0.2em] text-gray-400 hover:text-white transition-all duration-200">Live Work</a>
+        <a href="#about" class="text-[10px] font-bold uppercase tracking-[0.2em] text-gray-400 hover:text-white transition-all duration-200">About</a>
+      </div>
+
+      <div class="flex items-center gap-4">
+        <a href="https://x.com/W3Bleeze" target="_blank" class="text-gray-400 hover:text-white transition-colors duration-200 flex items-center justify-center">
+          <iconify-icon icon="ri:twitter-x-fill" width="18"></iconify-icon>
+        </a>
+        <a href="https://x.com/W3Bleeze" target="_blank" class="px-5 py-2.5 bg-white text-black font-bold uppercase text-[10px] tracking-[0.15em] rounded hover:bg-gray-200 transition-all duration-300 shadow-sm">
+          Work With Me
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <section id="about" class="relative pt-24 pb-20 px-4 sm:px-6 overflow-hidden border-b border-brandBorder">
+    <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+        
+        <div class="reveal relative flex justify-center lg:justify-start">
+            <div class="relative group w-72 h-[400px] sm:w-80 sm:h-[450px] md:w-[380px] md:h-[490px]">
+                
+                <div class="absolute -inset-0.5 bg-gradient-to-b from-white/10 to-transparent rounded-2xl blur-md opacity-60 group-hover:opacity-100 transition-all duration-700"></div>
+                
+                <div class="relative h-full w-full bg-brandDark border border-brandBorder rounded-2xl overflow-hidden shadow-2xl">
+                    
+                    <img src="bleeze.png" alt="Bleeze Profile Identity" class="w-full h-full object-cover object-top filter grayscale contrast-[1.02] group-hover:scale-102 transition-all duration-700">
+                    
+                    <div class="absolute bottom-0 w-full p-5 sm:p-6 bg-gradient-to-t from-brandDark via-brandDark/90 to-transparent">
+                        <div class="flex justify-between items-end">
+                            <div class="text-left">
+                                <p class="font-mono text-[9px] text-gray-400 mb-1.5 uppercase tracking-[0.25em]" style="line-height: 1.0 !important;">Status: Based Operator</p>
+                                <h3 class="font-sans font-extrabold text-xl sm:text-2xl text-white tracking-tighter uppercase" style="line-height: 1.1 !important;">BLEEZE ♣️ ETH</h3>
+                            </div>
+                            <div class="h-9 w-9 flex items-center justify-center border border-brandBorder rounded bg-brandCard/60 backdrop-blur-md text-white">
+                                <iconify-icon icon="ri:verified-badge-line" width="18"></iconify-icon>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <div class="reveal text-center lg:text-left flex flex-col items-center lg:items-start">
+          
+            <h2 class="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tighter text-white mb-6 uppercase" style="line-height: 1.15 !important;">
+                Moving Past <br> <span class="text-gray-400">Unpredictable Growth</span>
+            </h2>
+
+            <div class="space-y-6 text-gray-400 text-sm sm:text-base max-w-xl">
+                <p class="leading-relaxed" style="line-height: 1.6 !important;">
+                    I partner directly with early-stage Web3 founders to establish structured distribution systems that reliably turn attention into consistent user growth.
+                </p>
+                
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2 text-left">
+                    
+                    <div class="p-4 bg-brandCard/40 border border-brandBorder rounded-xl hover:border-gray-600 transition-all duration-300">
+                        <p class="text-[9px] font-mono text-white mb-2 uppercase tracking-widest font-bold">Audience Delivery</p>
+                        <p class="text-xs text-gray-400 leading-normal" style="line-height: 1.5 !important;">
+                            Connecting your project with active timelines and users through targeted communication.
+                        </p>
+                    </div>
+                    
+                    <div class="p-4 bg-brandCard/40 border border-brandBorder rounded-xl hover:border-gray-600 transition-all duration-300">
+                        <p class="text-[9px] font-mono text-white mb-2 uppercase tracking-widest font-bold">Clear Market Presence</p>
+                        <p class="text-xs text-gray-400 leading-normal" style="line-height: 1.5 !important;">
+                            Bridging the division between product shipping schedules and baseline community discussion.
+                        </p>
+                    </div>
+                    
+                </div>
+
+                <p class="leading-relaxed" style="line-height: 1.6 !important;">
+                    My layout process does not rely on simple content creation alone. Instead, it coordinates content, direct outreach, and project positioning to protect your long-term social visibility across Crypto Twitter and active Web3 networks.
+                </p>
+
+                <p class="pt-5 border-t border-brandBorder text-xs sm:text-sm font-medium italic text-gray-400 text-center lg:text-left w-full" style="line-height: 1.5 !important;">
+                    "Sustained distribution isn't about chasing viral spikes. It is about creating reliable visibility that compounds daily."
+                </p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<div class="max-w-5xl mx-auto px-4 sm:px-6 bg-brandDark">
+    <div class="w-full h-px bg-gradient-to-r from-transparent via-brandBorder to-transparent"></div>
+</div>
+
+<section id="problem" class="relative py-16 px-4 sm:px-6 overflow-hidden bg-brandDark">
+    <div class="max-w-5xl mx-auto flex flex-col items-center">
+        
+        <div class="w-full text-center mb-10 flex flex-col items-center">
+            <span class="text-[9px] font-mono font-bold text-gray-500 uppercase tracking-[0.25em] block mb-2.5" style="line-height: 1.2 !important;">Market Condition</span>
+            <h2 class="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tighter text-white uppercase max-w-xl mx-auto" style="line-height: 1.15 !important;">
+                The Real Problem <br class="hidden sm:inline"> In <span class="text-gray-400">Web3 Growth</span>
+            </h2>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 w-full items-center">
+            
+            <div class="lg:col-span-6 text-center lg:text-left flex flex-col items-center lg:items-start space-y-4 text-gray-400 text-sm sm:text-base max-w-md mx-auto lg:mx-0">
+                <p class="leading-relaxed" style="line-height: 1.6 !important;">
+                    Most Web3 projects do not struggle with building out their core technology. They struggle with simply being seen by the right audience. 
+                </p>
+                <p class="text-white font-semibold leading-relaxed" style="line-height: 1.6 !important;">
+                    Founders ship updates constantly, but distribution remains completely inconsistent. Great products stay unnoticed while public attention moves elsewhere.
+                </p>
+            </div>
+
+            <div class="lg:col-span-6 space-y-3 w-full max-w-md mx-auto lg:mx-0">
+                
+                <div class="p-4 rounded-xl bg-brandCard/30 border border-brandBorder flex flex-col sm:flex-row items-center sm:items-start gap-3 text-center sm:text-left w-full">
+                    <iconify-icon icon="lucide:clock-3" class="text-gray-400 text-lg shrink-0 mt-0.5"></iconify-icon>
+                    <div class="w-full">
+                        <span class="text-xs sm:text-sm font-bold text-white uppercase tracking-wide block" style="line-height: 1.4 !important;">Posts disappear in hours</span>
+                    </div>
+                </div>
+
+                <div class="p-4 rounded-xl bg-brandCard/30 border border-brandBorder flex flex-col sm:flex-row items-center sm:items-start gap-3 text-center sm:text-left w-full">
+                    <iconify-icon icon="lucide:users-2" class="text-gray-400 text-lg shrink-0 mt-0.5"></iconify-icon>
+                    <div class="w-full">
+                        <span class="text-xs sm:text-sm font-bold text-white uppercase tracking-wide block" style="line-height: 1.4 !important;">Communities stagnate over time</span>
+                    </div>
+                </div>
+
+                <div class="p-4 rounded-xl bg-brandCard/30 border border-brandBorder flex flex-col sm:flex-row items-center sm:items-start gap-3 text-center sm:text-left w-full">
+                    <iconify-icon icon="lucide:trending-down" class="text-gray-400 text-lg shrink-0 mt-0.5"></iconify-icon>
+                    <div class="w-full">
+                        <span class="text-xs sm:text-sm font-bold text-white uppercase tracking-wide block" style="line-height: 1.4 !important;">Growth becomes unpredictable</span>
+                    </div>
+                </div>
+
+                <div class="p-4 rounded-xl bg-brandCard/30 border border-brandBorder flex flex-col sm:flex-row items-center sm:items-start gap-3 text-center sm:text-left w-full">
+                    <iconify-icon icon="lucide:shuffle" class="text-gray-400 text-lg shrink-0 mt-0.5"></iconify-icon>
+                    <div class="w-full">
+                        <span class="text-xs sm:text-sm font-bold text-white uppercase tracking-wide block" style="line-height: 1.4 !important;">Visibility depends on luck, not systems</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<div class="max-w-5xl mx-auto px-4 sm:px-6 bg-brandDark">
+    <div class="w-full h-px bg-gradient-to-r from-transparent via-brandBorder to-transparent"></div>
+</div>
+
+<section id="solution" class="relative py-16 px-4 sm:px-6 overflow-hidden bg-brandDark">
+    <div class="max-w-6xl mx-auto flex flex-col items-center">
+        
+        <div class="w-full text-center mb-12 flex flex-col items-center">
+            <span class="text-[9px] font-mono font-bold text-gray-500 uppercase tracking-[0.25em] block mb-2.5" style="line-height: 1.2 !important;">The Strategy</span>
+            <h2 class="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tighter text-white uppercase max-w-2xl" style="line-height: 1.15 !important;">
+                Growth &amp; <span class="text-gray-400">Distribution System</span>
+            </h2>
+            <p class="text-gray-400 text-sm sm:text-base mt-3 max-w-md mx-auto" style="line-height: 1.6 !important;">
+                Fixing the missing layer between product creation and consistent market attention.
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 w-full">
+            
+            <div class="p-6 rounded-xl border border-brandBorder bg-brandCard/20 text-center sm:text-left flex flex-col items-center sm:items-start w-full">
+                <div class="w-10 h-10 rounded bg-white/5 border border-brandBorder flex items-center justify-center mb-4 text-white shrink-0">
+                  <iconify-icon icon="lucide:eye" width="18"></iconify-icon>
+                </div>
+                <h3 class="text-base font-bold text-white uppercase mb-2 block tracking-tight" style="line-height: 1.4 !important;">X / Twitter Visibility Loops</h3>
+                <p class="text-xs sm:text-sm text-gray-400 leading-relaxed" style="line-height: 1.6 !important;">
+                    Creating consistent content schedules and interaction patterns that keep your project visible on relevant social feeds.
+                </p>
+            </div>
+
+            <div class="p-6 rounded-xl border border-brandBorder bg-brandCard/20 text-center sm:text-left flex flex-col items-center sm:items-start w-full">
+                <div class="w-10 h-10 rounded bg-white/5 border border-brandBorder flex items-center justify-center mb-4 text-white shrink-0">
+                  <iconify-icon icon="lucide:arrow-up-right" width="18"></iconify-icon>
+                </div>
+                <h3 class="text-base font-bold text-white uppercase mb-2 block tracking-tight" style="line-height: 1.4 !important;">Targeted Outreach Systems</h3>
+                <p class="text-xs sm:text-sm text-gray-400 leading-relaxed" style="line-height: 1.6 !important;">
+                    Connecting projects directly with relevant active users, specific communities, and foundational operators to drive high-intent momentum.
+                </p>
+            </div>
+
+            <div class="p-6 rounded-xl border border-brandBorder bg-brandCard/20 text-center sm:text-left flex flex-col items-center sm:items-start w-full">
+                <div class="w-10 h-10 rounded bg-white/5 border border-brandBorder flex items-center justify-center mb-4 text-white shrink-0">
+                  <iconify-icon icon="lucide:message-square" width="18"></iconify-icon>
+                </div>
+                <h3 class="text-base font-bold text-white uppercase mb-2 block tracking-tight" style="line-height: 1.4 !important;">Positioning &amp; Narrative Flow</h3>
+                <p class="text-xs sm:text-sm text-gray-400 leading-relaxed" style="line-height: 1.6 !important;">
+                    Shaping how your project, core features, and technical value layers are viewed and discussed across market timelines.
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<div class="max-w-6xl mx-auto px-4 sm:px-6 bg-brandDark">
+    <div class="w-full h-px bg-gradient-to-r from-transparent via-brandBorder to-transparent"></div>
+</div>
+
+<section id="services" class="relative py-16 px-4 sm:px-6 overflow-hidden bg-brandDark">
+    <div class="max-w-6xl mx-auto flex flex-col items-center">
+        
+        <div class="w-full text-center mb-12 flex flex-col items-center">
+            <span class="text-[9px] font-mono font-bold text-gray-500 uppercase tracking-[0.25em] block mb-2.5" style="line-height: 1.2 !important;">Engagement Models</span>
+            <h2 class="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tighter text-white uppercase max-w-xl mx-auto" style="line-height: 1.15 !important;">
+                What I <span class="text-gray-400">Help With</span>
+            </h2>
+            <p class="text-gray-400 text-sm sm:text-base mt-3 max-w-lg mx-auto" style="line-height: 1.6 !important;">
+                Instead of treating growth as one-off actions, I build systems that compound public visibility over time.
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 w-full text-left">
+            
+            <div class="p-6 sm:p-8 rounded-xl border border-brandBorder bg-brandCard/20 flex flex-col justify-between items-center sm:items-start text-center sm:text-left w-full transition-all duration-300 hover:border-gray-700">
+                <div class="w-full flex flex-col items-center sm:items-start">
+                    <div class="w-9 h-9 rounded bg-white/5 border border-brandBorder flex items-center justify-center mb-4 text-white shrink-0">
+                        <iconify-icon icon="lucide:zap" width="16"></iconify-icon>
+                    </div>
+                    <h3 class="text-lg sm:text-xl font-bold text-white uppercase mb-3 block tracking-tight" style="line-height: 1.3 !important;">Growth Sprint (Execution Cycle)</h3>
+                    <p class="text-xs sm:text-sm text-gray-400 mb-6" style="line-height: 1.6 !important;">
+                        A focused, high-intensity execution phase designed to activate immediate attention loops, setup direct outreach paths, and build steady audience flow.
+                    </p>
+                </div>
+                <span class="text-[9px] font-mono font-bold uppercase tracking-widest text-white bg-white/5 px-3 py-1.5 rounded border border-brandBorder block" style="line-height: 1.2 !important;">Focused Project Launch Cycle</span>
+            </div>
+
+            <div class="p-6 sm:p-8 rounded-xl border border-brandBorder bg-brandCard/20 flex flex-col justify-between items-center sm:items-start text-center sm:text-left w-full transition-all duration-300 hover:border-gray-700">
+                <div class="w-full flex flex-col items-center sm:items-start">
+                    <div class="w-9 h-9 rounded bg-white/5 border border-brandBorder flex items-center justify-center mb-4 text-white shrink-0">
+                        <iconify-icon icon="lucide:refresh-cw" width="16"></iconify-icon>
+                    </div>
+                    <h3 class="text-lg sm:text-xl font-bold text-white uppercase mb-3 block tracking-tight" style="line-height: 1.3 !important;">Monthly Distribution System</h3>
+                    <p class="text-xs sm:text-sm text-gray-400 mb-6" style="line-height: 1.6 !important;">
+                        Continuous marketing execution for founding teams who want continuous attention, reliable user acquisition tracking, and steady baseline network presence.
+                    </p>
+                </div>
+                <span class="text-[9px] font-mono font-bold uppercase tracking-widest text-white bg-white/5 px-3 py-1.5 rounded border border-brandBorder block" style="line-height: 1.2 !important;">Ongoing Monthly Engagement</span>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<div class="max-w-6xl mx-auto px-4 sm:px-6 bg-brandDark">
+    <div class="w-full h-px bg-gradient-to-r from-transparent via-brandBorder to-transparent"></div>
+</div>
+
+<section id="workflow" class="relative py-16 px-4 sm:px-6 overflow-hidden bg-brandDark">
+    <div class="max-w-4xl mx-auto flex flex-col items-center">
+        
+        <div class="w-full text-center mb-12 flex flex-col items-center">
+            <span class="text-[9px] font-mono font-bold text-gray-500 uppercase tracking-[0.25em] block mb-2.5" style="line-height: 1.2 !important;">Process</span>
+            <h2 class="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tighter text-white uppercase max-w-xl mx-auto" style="line-height: 1.15 !important;">
+                Simple Execution <span class="text-gray-400">Flow</span>
+            </h2>
+        </div>
+
+        <div class="w-full space-y-4 block">
+            
+            <div class="p-5 rounded-xl border border-brandBorder bg-brandCard/20 flex flex-col sm:flex-row items-center sm:items-start gap-4 text-center sm:text-left w-full block transition-all duration-300 hover:border-gray-700">
+                <div class="w-8 h-8 rounded bg-white text-black font-mono font-extrabold flex items-center justify-center shrink-0 text-xs">01</div>
+                <div class="w-full">
+                    <h4 class="text-base font-bold text-white uppercase block mb-1" style="line-height: 1.4 !important;">Share Your Project Status</h4>
+                    <p class="text-xs sm:text-sm text-gray-400" style="line-height: 1.6 !important;">
+                        You map out your current product features, your upcoming launch milestones, and your exact growth bottlenecks.
+                    </p>
+                </div>
+            </div>
+
+            <div class="p-5 rounded-xl border border-brandBorder bg-brandCard/20 flex flex-col sm:flex-row items-center sm:items-start gap-4 text-center sm:text-left w-full block transition-all duration-300 hover:border-gray-700">
+                <div class="w-8 h-8 rounded bg-white text-black font-mono font-extrabold flex items-center justify-center shrink-0 text-xs">02</div>
+                <div class="w-full">
+                    <h4 class="text-base font-bold text-white uppercase block mb-1" style="line-height: 1.4 !important;">Identify Attention Leaks</h4>
+                    <p class="text-xs sm:text-sm text-gray-400" style="line-height: 1.6 !important;">
+                        I review your social footprint to track exactly where feed views are dropping off or where user conversions are losing momentum.
+                    </p>
+                </div>
+            </div>
+
+            <div class="p-5 rounded-xl border border-brandBorder bg-brandCard/20 flex flex-col sm:flex-row items-center sm:items-start gap-4 text-center sm:text-left w-full block transition-all duration-300 hover:border-gray-700">
+                <div class="w-8 h-8 rounded bg-white text-black font-mono font-extrabold flex items-center justify-center shrink-0 text-xs">03</div>
+                <div class="w-full">
+                    <h4 class="text-base font-bold text-white uppercase block mb-1" style="line-height: 1.4 !important;">Deploy Distribution Setup</h4>
+                    <p class="text-xs sm:text-sm text-gray-400" style="line-height: 1.6 !important;">
+                        I set up tailored content workflows, active outreach strategies, and communication templates across your leading public channels.
+                    </p>
+                </div>
+            </div>
+
+            <div class="p-5 rounded-xl border border-brandBorder bg-brandCard/20 flex flex-col sm:flex-row items-center sm:items-start gap-4 text-center sm:text-left w-full block transition-all duration-300 hover:border-gray-700">
+                <div class="w-8 h-8 rounded bg-white text-black font-mono font-extrabold flex items-center justify-center shrink-0 text-xs">04</div>
+                <div class="w-full">
+                    <h4 class="text-base font-bold text-white uppercase block mb-1" style="line-height: 1.4 !important;">Secure Steady Visibility</h4>
+                    <p class="text-xs sm:text-sm text-gray-400" style="line-height: 1.6 !important;">
+                        Your project begins to capture reliable audience interactions, steady timeline visibility, and clear user engagement.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<div class="max-w-4xl mx-auto px-4 sm:px-6 bg-brandDark">
+    <div class="w-full h-px bg-gradient-to-r from-transparent via-brandBorder to-transparent"></div>
+</div>
+
+<section id="proof" class="relative py-16 px-4 sm:px-6 overflow-hidden bg-brandDark">
+    <div class="max-w-6xl mx-auto flex flex-col items-center">
+        
+        <div class="w-full text-center mb-12 flex flex-col items-center">
+            <span class="text-[9px] font-mono font-bold text-gray-500 uppercase tracking-[0.25em] block mb-2.5" style="line-height: 1.2 !important;">Live Work</span>
+            <h2 class="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tighter text-white uppercase max-w-xl mx-auto" style="line-height: 1.15 !important;">
+                What I'm <span class="text-gray-400">Building</span>
+            </h2>
+            <p class="text-gray-400 text-sm sm:text-base mt-3 max-w-lg mx-auto" style="line-height: 1.6 !important;">
+                Since early-stage partners prove their value through real execution, this section displays live strategic projects and client workflows.
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 w-full text-left">
+            
+            <div class="p-6 bg-brandCard/20 border border-brandBorder rounded-xl flex flex-col justify-between items-center sm:items-start text-center sm:text-left w-full block transition-all duration-300 hover:border-gray-700">
+                <div class="w-full">
+                    <div class="flex items-center gap-2 mb-3 justify-center sm:justify-start">
+                        <iconify-icon icon="ri:twitter-x-fill" class="text-white text-base"></iconify-icon>
+                        <span class="text-[9px] font-mono font-bold tracking-widest text-gray-400 uppercase block" style="line-height: 1.2 !important;">Social Content</span>
+                    </div>
+                    <h3 class="text-base font-bold text-white uppercase mb-2 block tracking-tight" style="line-height: 1.4 !important;">X Threads &amp; Breakdowns</h3>
+                    <p class="text-xs sm:text-sm text-gray-400" style="line-height: 1.6 !important;">Written audience analyses, simplified technical updates, and direct project value explanations that perform on live feeds.</p>
+                </div>
+            </div>
+
+            <div class="p-6 bg-brandCard/20 border border-brandBorder rounded-xl flex flex-col justify-between items-center sm:items-start text-center sm:text-left w-full block transition-all duration-300 hover:border-gray-700">
+                <div class="w-full">
+                    <div class="flex items-center gap-2 mb-3 justify-center sm:justify-start">
+                        <iconify-icon icon="lucide:git-pull-request" class="text-white text-base"></iconify-icon>
+                        <span class="text-[9px] font-mono font-bold tracking-widest text-gray-400 uppercase block" style="line-height: 1.2 !important;">Outreach Loops</span>
+                    </div>
+                    <h3 class="text-base font-bold text-white uppercase mb-2 block tracking-tight" style="line-height: 1.4 !important;">Outreach Systems in Action</h3>
+                    <p class="text-xs sm:text-sm text-gray-400" style="line-height: 1.6 !important;">Live interaction maps showing how specific early adopters, developers, and relevant community operators are messaged systematically.</p>
+                </div>
+            </div>
+
+            <div class="p-6 bg-brandCard/20 border border-brandBorder rounded-xl flex flex-col justify-between items-center sm:items-start text-center sm:text-left w-full block transition-all duration-300 hover:border-gray-700">
+                <div class="w-full">
+                    <div class="flex items-center gap-2 mb-3 justify-center sm:justify-start">
+                        <iconify-icon icon="lucide:layout" class="text-white text-base"></iconify-icon>
+                        <span class="text-[9px] font-mono font-bold tracking-widest text-gray-400 uppercase block" style="line-height: 1.2 !important;">Client Builds</span>
+                    </div>
+                    <h3 class="text-base font-bold text-white uppercase mb-2 block tracking-tight" style="line-height: 1.4 !important;">Portfolio Layouts</h3>
+                    <p class="text-xs sm:text-sm text-gray-400" style="line-height: 1.6 !important;">Complete profile setups and custom visual structures built for Web3 professionals to capture incoming profile visits effectively.</p>
+                </div>
+            </div>
+
+            <div class="p-6 bg-brandCard/20 border border-brandBorder rounded-xl flex flex-col lg:flex-row justify-between items-center sm:items-start lg:items-center text-center sm:text-left w-full block sm:col-span-2 lg:col-span-3 transition-all duration-300 hover:border-gray-700 gap-4">
+                <div class="w-full">
+                    <div class="flex items-center gap-2 mb-3 justify-center sm:justify-start">
+                        <iconify-icon icon="lucide:trending-up" class="text-white text-base"></iconify-icon>
+                        <span class="text-[9px] font-mono font-bold tracking-widest text-gray-400 uppercase block" style="line-height: 1.2 !important;">Growth Insights</span>
+                    </div>
+                    <h3 class="text-base font-bold text-white uppercase mb-2 block tracking-tight" style="line-height: 1.4 !important;">Strategic Growth Thinking &amp; Live Audience Experiments</h3>
+                    <p class="text-xs sm:text-sm text-gray-400 max-w-2xl" style="line-height: 1.6 !important;">
+                        Real-time performance metrics tracking how variations in content formats, direct messaging styles, and project positioning changes impact user retention speeds.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<div class="max-w-6xl mx-auto px-4 sm:px-6 bg-brandDark">
+    <div class="w-full h-px bg-gradient-to-r from-transparent via-brandBorder to-transparent"></div>
+</div>
+
+<section id="contact" class="relative py-20 px-4 sm:px-6 overflow-hidden bg-brandDark">
+    <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[350px] h-[350px] bg-white/[0.012] rounded-full blur-[100px] pointer-events-none"></div>
+
+    <div class="max-w-3xl mx-auto text-center flex flex-col items-center relative z-10">
+        
+        <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded border border-brandBorder bg-brandCard/40 mb-6">
+            <span class="w-1.5 h-1.5 rounded-full bg-white"></span>
+            <span class="text-[9px] font-mono font-bold uppercase tracking-[0.25em] text-gray-300" style="line-height: 1.0 !important;">Secure Allocation</span>
+        </div>
+        
+        <h2 class="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tighter text-white uppercase mb-4 mx-auto max-w-xl" style="line-height: 1.15 !important;">
+            Let's Build Your <br> <span class="text-gray-400">Distribution Layer</span>
+        </h2>
+        
+        <p class="text-sm sm:text-base text-gray-400 max-w-lg mb-8 leading-relaxed" style="line-height: 1.6 !important;">
+            If you are actively building in Web3 and your project is not getting the market attention it deserves, we fix that. We build clear visibility setups that keep your updates consistently seen, shared, and discussed by the right network operators.
+        </p>
+        
+        <div class="w-full flex flex-col sm:flex-row items-center justify-center gap-4">
+          <a href="https://x.com/W3Bleeze" target="_blank" 
+             class="w-full sm:w-auto flex items-center justify-center gap-2 px-8 py-4 bg-white text-black font-bold uppercase text-[11px] tracking-widest rounded hover:bg-gray-200 transition-all duration-300 shadow-lg">
+            <iconify-icon icon="ri:twitter-x-fill" width="14"></iconify-icon>
+            DM to Book a Sprint
+          </a>
+        </div>
+
+    </div>
+</section>
+
+<footer class="w-full py-8 border-t border-brandBorder bg-brandDark px-4 sm:px-6">
+    <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
+        
+        <div class="flex flex-col sm:flex-row items-center gap-2 sm:gap-3">
+            <span class="text-[10px] font-bold text-white uppercase tracking-wider" style="line-height: 1.2 !important;">BLEEZE ♣️ ETH</span>
+            <span class="hidden sm:inline text-gray-600 text-xs">|</span>
+            <span class="text-[9px] font-mono text-gray-500 uppercase tracking-widest" style="line-height: 1.2 !important;">&copy; 2026. All Rights Reserved.</span>
+        </div>
+
+        <div>
+            <a href="#hero" class="group flex items-center gap-1.5 text-[9px] font-mono font-bold text-gray-500 hover:text-white uppercase tracking-widest transition-colors duration-200" style="line-height: 1.2 !important;">
+                Back to Top 
+                <iconify-icon icon="lucide:arrow-up" class="text-xs transition-transform duration-200 group-hover:-translate-y-0.5"></iconify-icon>
+            </a>
+        </div>
+
+    </div>
+</footer>
+
+  <section id="hero" class="relative min-h-screen flex items-center pt-28 pb-16 overflow-hidden">
+    <div class="absolute top-1/4 left-1/2 -translate-x-1/2 w-[500px] h-[500px] bg-white/[0.015] rounded-full blur-[140px] pointer-events-none"></div>
+    
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 w-full grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center relative z-10">
+      
+      <div class="reveal lg:col-span-7 text-center lg:text-left flex flex-col items-center lg:items-start order-2 lg:order-1">
+        
+        <h1 class="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold tracking-tighter text-white uppercase mb-6" style="line-height: 1.1 !important;">
+          I Turn Attention <br class="hidden sm:inline"> Into Structured <br class="hidden lg:inline"> <span class="text-gray-400">Distribution</span>
+        </h1>
+        
+        <p class="text-sm sm:text-base md:text-lg text-gray-400 max-w-xl mb-10" style="line-height: 1.6 !important;">
+          I help early-stage Web3 founders fix the missing layer between product shipping and sustained market visibility. No luck patterns. just consistent, predictable growth setups across X and core communities.
+        </p>
+        
+        <div class="flex flex-col sm:flex-row gap-3.5 w-full sm:w-auto">
+          <a href="https://x.com/W3Bleeze" target="_blank"
+             class="flex items-center justify-center gap-2.5 px-7 py-4 bg-white text-black font-bold uppercase text-[11px] tracking-widest rounded hover:bg-gray-200 transition-all duration-300">
+            Start A Growth Sprint
+          </a>
+        </div>
+      </div>
+
+      <div class="reveal lg:col-span-5 flex justify-center items-center order-1 lg:order-2" style="transition-delay: 150ms;">
+        <div class="relative w-64 h-64 sm:w-80 sm:h-80 lg:w-full max-w-[390px] aspect-square rounded-2xl overflow-hidden border border-brandBorder bg-brandCard shadow-2xl group">
+          <img src="bleeze.png" class="w-full h-full object-cover object-top filter grayscale contrast-[1.05] transition-all duration-700 group-hover:scale-105" alt="Bleeze Executive Presentation Portfolio Image">
+          <div class="absolute inset-0 bg-gradient-to-t from-brandDark/80 via-transparent to-transparent"></div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <script>
+    const observerOptions = { threshold: 0.05 };
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('active');
+        }
+      });
+    }, observerOptions);
+
+    window.addEventListener('DOMContentLoaded', () => {
+      document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
+    });
+  </script>
+
+</body>
+</html>
